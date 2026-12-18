@@ -99,11 +99,19 @@ export const ProductCard = ({ product }: { product: Card }) => {
   )
 }
 
-export const ProductGrid = ({ products, four = false }: { products: readonly Card[]; four?: boolean }) => (
-  <ul className={four ? shop.gridFour : shop.grid}>
+export const ProductGrid = ({ products, four = false, placeholders = 0 }: { products: readonly Card[]; four?: boolean; placeholders?: number }) => (
+  <ul className={four ? shop.gridFour : shop.grid} aria-busy={placeholders > 0 || undefined}>
     {products.map((p) => (
       <li key={p.id} className={shop.cell}>
         <ProductCard product={p} />
+      </li>
+    ))}
+    {[...Array(placeholders).keys()].map((i) => (
+      <li key={i} className={shop.cell} aria-hidden="true">
+        <div className={shop.skeleton}>
+          <div className={shop.skeletonTile} />
+          <div className={shop.skeletonLine} />
+        </div>
       </li>
     ))}
   </ul>
