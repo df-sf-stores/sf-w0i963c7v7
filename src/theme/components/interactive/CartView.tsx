@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { clsx } from 'clsx'
-import { CodeField, EditAnswers, Image, LineAnswers, Link, OrderSummary, Price, useCart, useOffers, useProductCards, useStorefront, type CartLine } from '@dripfunnel/storefront-core/theme'
+import { CodeField, EditAnswers, Image, LineAnswers, Link, OrderSummary, Price, useCart, useOffers, useProductCards, useStorefront, type CartLine } from '@shopevy/storefront-core/theme'
 import { packOf, slugOf, staples, starterBox, teluguKey } from '../catalog'
 import { Icon } from '../Icon'
 import { Notice } from '../Notice'
@@ -102,7 +102,7 @@ export const CartView = () => {
             {cart.lines.map((line) => {
               const pack = packOf(line.href)
               return (
-                <li key={line.versionId} className={clsx(cartStyles.line, line.pending && cartStyles.pending)}>
+                <li key={line.lineId ?? line.versionId} className={clsx(cartStyles.line, line.pending && cartStyles.pending)}>
                   <span className={clsx(cartStyles.thumb, familyClass[pack.family])}>
                     {line.photo ? <Image image={line.photo} alt={line.name} ratio={0.75} sizes="96px" /> : null}
                   </span>
@@ -131,19 +131,19 @@ export const CartView = () => {
                     {problemWords(line) ? <p className={cartStyles.problem}>{problemWords(line)}</p> : null}
                     <div className={cartStyles.actions}>
                       <div className={cartStyles.stepper} role="group" aria-label={t('shop.cart.quantity', { name: line.name })}>
-                        <button type="button" className={cartStyles.step} disabled={line.quantity <= 1} onClick={() => void page.setQuantity(line.versionId, line.quantity - 1)}>
+                        <button type="button" className={cartStyles.step} disabled={line.quantity <= 1} onClick={() => void page.setQuantity(line.versionId, line.quantity - 1, line.lineId)}>
                           <Icon name="minus" className={base.iconSmall} />
                           <span className={base.hidden}>{t('shop.cart.less')}</span>
                         </button>
                         <span className={cartStyles.quantity} aria-live="polite">
                           {line.quantity}
                         </span>
-                        <button type="button" className={cartStyles.step} onClick={() => void page.setQuantity(line.versionId, line.quantity + 1)}>
+                        <button type="button" className={cartStyles.step} onClick={() => void page.setQuantity(line.versionId, line.quantity + 1, line.lineId)}>
                           <Icon name="plus" className={base.iconSmall} />
                           <span className={base.hidden}>{t('shop.cart.more')}</span>
                         </button>
                       </div>
-                      <button type="button" className={cartStyles.remove} aria-label={t('shop.cart.removeNamed', { name: line.name })} onClick={() => void page.remove(line.versionId)}>
+                      <button type="button" className={cartStyles.remove} aria-label={t('shop.cart.removeNamed', { name: line.name })} onClick={() => void page.remove(line.versionId, line.lineId)}>
                         {t('shop.cart.remove')}
                       </button>
                     </div>

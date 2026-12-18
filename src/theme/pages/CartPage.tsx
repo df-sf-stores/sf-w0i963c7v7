@@ -1,4 +1,4 @@
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { CartView } from '../components/interactive/CartView'
 import { Layout } from '../components/Layout'
 

@@ -1,4 +1,4 @@
-import { useLocation } from '@dripfunnel/storefront-core/theme'
+import { useLocation } from '@shopevy/storefront-core/theme'
 import { PolicyTemplate } from '../components/PolicyTemplate'
 
 /** /policies/{privacy|terms|refunds|shipping}/; core's older /policies/returns/ reads as refunds. */

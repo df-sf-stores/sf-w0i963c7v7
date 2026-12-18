@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
-import { Image, ThemeImage, useStorefront, type Photo } from '@dripfunnel/storefront-core/theme'
+import { Image, ThemeImage, useStorefront, type Photo } from '@shopevy/storefront-core/theme'
 import { cutOut, teluguKey, type Slug } from '../catalog'
 import { Diamond, Icon } from '../Icon'
 import base from '../../styles/base.module.css'

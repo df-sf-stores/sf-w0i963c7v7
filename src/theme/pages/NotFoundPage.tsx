@@ -1,4 +1,4 @@
-import { Link, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Diamond, Icon } from '../components/Icon'
 import { Layout } from '../components/Layout'
 import base from '../styles/base.module.css'

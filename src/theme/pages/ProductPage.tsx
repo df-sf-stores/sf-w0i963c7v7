@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Breadcrumbs, LegalNotices, Link, Price, RichText, useProduct, useProductCards, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Breadcrumbs, LegalNotices, Link, Price, RichText, useProduct, useProductCards, useStorefront } from '@shopevy/storefront-core/theme'
 import { blurbKey, ingredientsKey, packOf, shelfKey, staples, teluguKey } from '../components/catalog'
 import { BuyBox } from '../components/interactive/BuyBox'
 import { CardHeart } from '../components/interactive/CardHeart'

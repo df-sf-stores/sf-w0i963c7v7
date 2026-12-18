@@ -1,7 +1,7 @@
 'use client'
 
 import { useId, useState } from 'react'
-import { Link } from '@dripfunnel/storefront-core/theme'
+import { Link } from '@shopevy/storefront-core/theme'
 import { Icon } from '../Icon'
 import base from '../../styles/base.module.css'
 

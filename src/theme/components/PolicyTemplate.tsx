@@ -1,4 +1,4 @@
-import { Link, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { dialable, shownPhone } from './contact'
 import { Icon } from './Icon'
 import { PolicyBody } from './interactive/PolicyBody'

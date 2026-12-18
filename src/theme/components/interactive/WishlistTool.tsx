@@ -1,6 +1,6 @@
 'use client'
 
-import { Link, useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { Icon } from '../Icon'
 import base from '../../styles/base.module.css'
 

@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { Checkbox, Link, PriceRange, navigate, useLoadOnScroll, useLocation, useOffers, useStorefront, type Listing, type SortKey } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Link, PriceRange, navigate, useLoadOnScroll, useLocation, useOffers, useStorefront, type Listing, type SortKey } from '@shopevy/storefront-core/theme'
 import { packOf, shelfKey, type Shelf } from '../catalog'
 import { Icon } from '../Icon'
 import { GridPlaceholder, ProductGrid } from '../ProductCard'

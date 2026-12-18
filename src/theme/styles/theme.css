@@ -1,4 +1,19 @@
+@keyframes shimmer {
+  0% {
+    background-image: linear-gradient(90deg, transparent 40%, var(--color-bg) 50%, transparent 60%);
+    background-size: 200% 100%;
+    background-position: 150% 0;
+  }
+  40%,
+  100% {
+    background-image: linear-gradient(90deg, transparent 40%, var(--color-bg) 50%, transparent 60%);
+    background-size: 200% 100%;
+    background-position: -50% 0;
+  }
+}
+
 @theme {
+  --animate-shimmer: shimmer 1.6s linear infinite;
   --color-bg: #f6efe0;
   --color-surface: #fff;
   --color-soft: #ebe0c9;

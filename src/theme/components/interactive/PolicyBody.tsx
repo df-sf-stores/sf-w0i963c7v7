@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Link, useInView } from '@dripfunnel/storefront-core/theme'
+import { Link, useInView } from '@shopevy/storefront-core/theme'
 import { Fold } from './Fold'
 import base from '../../styles/base.module.css'
 import story from '../../styles/story.module.css'

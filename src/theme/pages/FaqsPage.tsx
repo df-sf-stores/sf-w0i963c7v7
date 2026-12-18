@@ -1,4 +1,4 @@
-import { Link, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Fold } from '../components/interactive/Fold'
 import { Layout } from '../components/Layout'
 import { NeedPerson } from '../components/PolicyTemplate'

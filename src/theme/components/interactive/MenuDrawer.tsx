@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react'
-import { Link, useOffers, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useOffers, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { packOf } from '../catalog'
 import { dialable, shownPhone } from '../contact'
 import { Icon } from '../Icon'

@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useHead, useProductCards, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useHead, useProductCards, useStorefront } from '@shopevy/storefront-core/theme'
 import { Diamond, Icon } from '../components/Icon'
 import { Layout } from '../components/Layout'
 import { PackPicture } from '../components/ProductCard'

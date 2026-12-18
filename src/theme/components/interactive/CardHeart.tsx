@@ -1,7 +1,7 @@
 'use client'
 
 import { clsx } from 'clsx'
-import { useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { Icon } from '../Icon'
 import shop from '../../styles/shop.module.css'
 

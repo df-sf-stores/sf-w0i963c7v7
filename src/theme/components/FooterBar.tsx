@@ -1,4 +1,4 @@
-import { ConsentSettingsButton, Link, PoweredBy, ThemeImage, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentSettingsButton, Link, PoweredBy, ThemeImage, useStorefront } from '@shopevy/storefront-core/theme'
 import { clsx } from 'clsx'
 import { oneLine } from './contact'
 import base from '../styles/base.module.css'

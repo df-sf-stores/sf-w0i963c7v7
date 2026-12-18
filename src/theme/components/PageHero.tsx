@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Breadcrumbs, useStorefront, type Crumb } from '@dripfunnel/storefront-core/theme'
+import { Breadcrumbs, useStorefront, type Crumb } from '@shopevy/storefront-core/theme'
 import { Diamond } from './Icon'
 import base from '../styles/base.module.css'
 

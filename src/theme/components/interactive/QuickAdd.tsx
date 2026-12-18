@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { useCart, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useCart, useStorefront } from '@shopevy/storefront-core/theme'
 import { clsx } from 'clsx'
 import { slugOf } from '../catalog'
 import { Icon } from '../Icon'

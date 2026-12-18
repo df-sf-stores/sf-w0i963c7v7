@@ -1,4 +1,4 @@
-import { Link, Price, ThemeImage, useProductCards, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, Price, ThemeImage, useProductCards, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { AddBox } from '../components/interactive/AddBox'
 import { QuickAdd } from '../components/interactive/QuickAdd'
 import { packOf, staples, starterBox, teluguKey } from '../components/catalog'

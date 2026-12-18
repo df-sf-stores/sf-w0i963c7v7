@@ -1,4 +1,4 @@
-import { Image, Link, Price, ThemeImage, useStorefront, type ProductCard as Card } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, ThemeImage, useStorefront, type ProductCard as Card } from '@shopevy/storefront-core/theme'
 import { cutOut, packOf, shelfKey, teluguKey, type Family } from './catalog'
 import { Diamond } from './Icon'
 import { CardHeart } from './interactive/CardHeart'

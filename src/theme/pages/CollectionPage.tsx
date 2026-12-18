@@ -1,4 +1,4 @@
-import { Link, useCollection, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useCollection, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { ShelfView } from '../components/interactive/ShelfView'
 import { Retry } from '../components/interactive/Retry'
 import { Layout } from '../components/Layout'
